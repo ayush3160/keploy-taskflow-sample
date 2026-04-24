@@ -1,0 +1,468 @@
+🐰 Keploy: 2026-04-24T10:53:11.899817858+01:00 	[34mINFO[0m	Starting Keploy	{"version": "3.3.0", "buildSource": "unknown", "apiServerURL": "https://api.keploy.io", "inDocker": false}
+API key verified successfully!
+
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▄[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▄[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▒[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▀[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▌[0m
+[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▌[0m[38;5;202m▌[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▀[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▌[0m[38;5;202m▀[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▌[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▄[0m[38;5;202m▌[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m▌[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m▌[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m
+[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m [0m[38;5;208m▓[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m█[0m[38;5;208m▌[0m[38;5;208m▓[0m[38;5;202m▓[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m▓[0m[38;5;202m▓[0m[38;5;202m [0m[38;5;202m▐[0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m
+[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m [0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▀[0m[38;5;214m▀[0m[38;5;214m▀[0m[38;5;214m▀[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▓[0m[38;5;214m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m▓[0m[38;5;202m▌[0m[38;5;202m▄[0m[38;5;202m▄[0m[38;5;202m [0m[38;5;202m▐[0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m▄[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m▀[0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m[38;5;202m [0m[38;5;202m▀[0m[38;5;202m█[0m[38;5;202m▄[0m[38;5;202m▄[0m[38;5;202m█[0m[38;5;202m▀[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▓[0m[38;5;202m█[0m
+[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m▓[0m[38;5;226m▌[0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;202m [0m[38;5;202m▐[0m[38;5;202m█[0m[38;5;202m▌[0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m█[0m[38;5;202m▌[0m
+[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m▓[0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;226m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202m [0m[38;5;202mE[0m[38;5;202mN[0m[38;5;202mT[0m[38;5;202mE[0m[38;5;202mR[0m[38;5;202mP[0m[38;5;202mR[0m[38;5;202mI[0m[38;5;202mS[0m[38;5;202mE[0m[38;5;202m [0m[38;5;202mE[0m[38;5;202mD[0m[38;5;202mI[0m[38;5;202mT[0m[38;5;202mI[0m[38;5;202mO[0m[38;5;202mN[0m
+
+Keploy Enterprise: 3.3.0
+
+🐰 Keploy: 2026-04-24T10:53:13.164430987+01:00 	[35mDEBUG[0m	config has been initialised	{"for cmd": "test", "config": {"path":"","appName":"taskflow","appId":0,"command":"docker compose up","templatize":{"testSets":[]},"port":0,"e2e":false,"dnsPort":26789,"proxyPort":16789,"incomingProxyPort":36789,"debug":true,"disableTele":false,"disableANSI":false,"jsonOutput":false,"inDocker":false,"containerName":"api","networkName":"","buildDelay":30,"test":{"selectedTests":{},"globalNoise":{"global":{},"test-sets":{}},"replaceWith":{"global":{"url":{},"port":{}},"test-sets":{}},"delay":20,"host":"localhost","port":0,"grpcPort":0,"ssePort":0,"protocol":{"grpc":{"port":0},"http":{"port":0},"sse":{"port":0}},"apiTimeout":60,"skipCoverage":false,"coverageReportPath":"","ignoreOrdering":true,"mongoPassword":"default@123","language":"","removeUnusedMocks":false,"preserveFailedMocks":false,"fallBackOnMiss":false,"jacocoAgentPath":"","basePath":"","mocking":true,"ignoredTests":{},"disableLineCoverage":false,"disableMockUpload":false,"useLocalMock":false,"updateTemplate":false,"mustPass":false,"maxFailAttempts":5,"maxFlakyChecks":1,"protoFile":"","protoDir":"","protoInclude":[],"compareAll":false,"schemaMatch":false,"updateTestMapping":false,"disableAutoHeaderNoise":false,"strictMockWindow":true},"record":{"filters":[],"basePath":"","recordTimer":0,"metadata":"","sync":false,"enableSampling":0,"memoryLimit":0,"globalPassthrough":false,"tlsPrivateKeyPath":""},"report":{"selectedTestSets":{},"showFullBody":false,"reportPath":"","summary":false,"testCaseIDs":[],"format":""},"normalize":{"selectedTests":null,"testReport":"","allowHighRisk":false},"rerecord":{"selectedTests":null,"filters":null,"host":"","port":0,"showDiff":false,"grpcPort":0,"ssePort":0,"apiTimeout":0,"amendTestSet":false,"branch":"","owner":""},"disableMapping":true,"retryPassing":false,"configPath":"/home/ayush/debug-cloud-replay/repro/taskflow","bypassRules":[],"enableTesting":false,"generateGithubActions":false,"keployContainer":"keploy-v3","keployNetwork":"keploy-network","cmdType":"native","contract":{"services":[],"tests":[],"path":"","download":false,"generate":false,"driven":"consumer","mappings":{"servicesMapping":{},"self":"s1"}},"agent":{"ClientNSPID":0,"Container":"","KeployContainer":"","DockerDelay":0,"Synchronous":false,"AgentURI":"","IsDocker":false,"CommandType":"","EnableTesting":false,"ProxyPort":0,"IncomingProxyPort":0,"DnsPort":0,"Mode":"","GlobalPassthrough":false,"AgentPort":0,"AppPorts":null,"AppNetworks":null,"NetworkAliases":null,"BuildDelay":0,"PassThroughPorts":null,"MemoryLimit":0,"ConfigPath":"","ExtraArgs":null,"EnableSampling":0,"EnableIPv6Redirect":false,"CAJavaHome":"","InMemoryCompose":null},"inCi":false,"serverPort":0,"mockDownload":{"registryIds":[]}}}
+🐰 Keploy: 2026-04-24T10:53:13.164703544+01:00 	[35mDEBUG[0m	app hooks initialized - oss
+🐰 Keploy: 2026-04-24T10:53:13.164771403+01:00 	[35mDEBUG[0m	Setting up enterprise hooks	{"cmd": "test"}
+🐰 Keploy: 2026-04-24T10:53:13.164783113+01:00 	[34mINFO[0m	Using main branch for test suites. To use a different branch, pass --branch <name>	{"branch": "main", "appId": "taskflow"}
+🐰 Keploy: 2026-04-24T10:53:13.164791593+01:00 	[35mDEBUG[0m	Starting Keploy replay... Please wait.
+🐰 Keploy: 2026-04-24T10:53:13.164825513+01:00 	[34mINFO[0m	Test Sets to be Replayed	{"testSets": ["test-set-0"]}
+🐰 Keploy: 2026-04-24T10:53:13.164836473+01:00 	[35mDEBUG[0m	creating a folder for the keploy generated testcases	{"error": "open /home/ayush/debug-cloud-replay/repro/taskflow/keploy/reports: no such file or directory"}
+🐰 Keploy: 2026-04-24T10:53:13.164877653+01:00 	[35mDEBUG[0m	failed to open file docker	{"error": "open docker: no such file or directory"}
+🐰 Keploy: 2026-04-24T10:53:13.164884773+01:00 	[35mDEBUG[0m	failed to detect language, skipping coverage calculation. please use --language to manually set the language
+🐰 Keploy: 2026-04-24T10:53:13.164888613+01:00 	[35mDEBUG[0m	language detected	{"language": "Unknown", "executable": "docker"}
+🐰 Keploy: 2026-04-24T10:53:13.165360268+01:00 	[35mDEBUG[0m	Using available ports	{"agent-port": 34819, "proxy-port": 16789, "dns-port": 26789}
+🐰 Keploy: 2026-04-24T10:53:13.165371689+01:00 	[35mDEBUG[0m	Application command provided :	{"cmd": "docker compose up"}
+🐰 Keploy: 2026-04-24T10:53:13.166242181+01:00 	[35mDEBUG[0m	Found docker compose file paths: [docker-compose.yml]
+🐰 Keploy: 2026-04-24T10:53:13.16635731+01:00 	[35mDEBUG[0m	Generating agent service with command	{"command": ["--port", "34819", "--proxy-port", "16789", "--dns-port", "26789", "--client-pid", "3498471", "--mode", "test", "--is-docker", "--debug", "--enable-testing", "--config-path", "/home/ayush/debug-cloud-replay/repro/taskflow", "--build-delay", "30"]}
+🐰 Keploy: 2026-04-24T10:53:13.166375189+01:00 	[35mDEBUG[0m	dedup and time freeze are disabled, skipping before docker compose setup hook - enterprise
+🐰 Keploy: 2026-04-24T10:53:13.167120163+01:00 	[35mDEBUG[0m	Created new temporary docker-compose for keploy internal use	{"path": "docker-compose-tmp.yaml"}
+🐰 Keploy: 2026-04-24T10:53:13.167183732+01:00 	[34mINFO[0m	Running application using a temporary Keploy-generated Docker Compose file (will be cleaned up automatically)	{"cmd": "docker compose -f ./docker-compose-tmp.yaml up --abort-on-container-exit --exit-code-from api", "composePath": "docker-compose-tmp.yaml"}
+🐰 Keploy: 2026-04-24T10:53:13.167188852+01:00 	[35mDEBUG[0m	Keploy client setup completed successfully
+🐰 Keploy: 2026-04-24T10:53:13.167254261+01:00 	[35mDEBUG[0m	Config file not found, using default config	{"testSet": "test-set-0", "filePath": "/home/ayush/debug-cloud-replay/repro/taskflow/keploy/test-set-0", "error": "failed to read the file: open /home/ayush/debug-cloud-replay/repro/taskflow/keploy/test-set-0/config.yaml: no such file or directory"}
+🐰 Keploy: 2026-04-24T10:53:13.167266051+01:00 	[35mDEBUG[0m	Initialized empty TestSet for missing config	{"testSet": "test-set-0"}
+🐰 Keploy: 2026-04-24T10:53:13.167273241+01:00 	[35mDEBUG[0m	Not setting secrets	{"testSet": "test-set-0", "configSupportsSecrets": true, "secretCount": 0}
+🐰 Keploy: 2026-04-24T10:53:13.167277841+01:00 	[35mDEBUG[0m	test set config for upload mock not found, continuing with local mock	{"testSetID": "test-set-0"}
+🐰 Keploy: 2026-04-24T10:53:13.167285821+01:00 	[34mINFO[0m	running	{"test-set": "test-set-0", "attempt": 1}
+🐰 Keploy: 2026-04-24T10:53:13.171641062+01:00 	[35mDEBUG[0m	Config file not found, using default config	{"testSet": "test-set-0", "filePath": "/home/ayush/debug-cloud-replay/repro/taskflow/keploy/test-set-0", "error": "failed to read the file: open /home/ayush/debug-cloud-replay/repro/taskflow/keploy/test-set-0/config.yaml: no such file or directory"}
+🐰 Keploy: 2026-04-24T10:53:13.171663372+01:00 	[35mDEBUG[0m	Initialized empty TestSet for missing config	{"testSet": "test-set-0"}
+🐰 Keploy: 2026-04-24T10:53:13.171669812+01:00 	[35mDEBUG[0m	Not setting secrets	{"testSet": "test-set-0", "configSupportsSecrets": true, "secretCount": 0}
+🐰 Keploy: 2026-04-24T10:53:13.171757271+01:00 	[35mDEBUG[0m	Output is NOT a TTY (Docker Compose -> Stdout/Stderr)
+🐰 Keploy: 2026-04-24T10:53:13.171764861+01:00 	[34mINFO[0m	Starting Application :	{"executing_cmd": "/usr/bin/sh -c docker compose -f ./docker-compose-tmp.yaml up --abort-on-container-exit --exit-code-from api"}
+ Image docker.io/keploy/enterprise:v3.3.0 Pulling 
+🐰 Keploy: 2026-04-24T10:53:14.171796046+01:00 	[35mDEBUG[0m	Checking agent health	{"url": "http://localhost:34819/agent/health"}
+🐰 Keploy: 2026-04-24T10:53:15.172259106+01:00 	[35mDEBUG[0m	Checking agent health	{"url": "http://localhost:34819/agent/health"}
+🐰 Keploy: 2026-04-24T10:53:16.171881075+01:00 	[35mDEBUG[0m	Checking agent health	{"url": "http://localhost:34819/agent/health"}
+ dc82bb550350 Pulling fs layer 
+ e35bbb871a0c Pulling fs layer 
+ 4224649b16ff Pulling fs layer 
+ 4ed6408da5ad Pulling fs layer 
+ dc82bb550350 Download complete 
+ 4ed6408da5ad Downloading [=>                                                 ]  1.049MB/40.77MB
+ 4ed6408da5ad Downloading [===========>                                       ]  9.437MB/40.77MB
+ 4ed6408da5ad Downloading [====================>                              ]  16.78MB/40.77MB
+🐰 Keploy: 2026-04-24T10:53:17.172634346+01:00 	[35mDEBUG[0m	Checking agent health	{"url": "http://localhost:34819/agent/health"}
+ 4ed6408da5ad Downloading [=========================>                         ]  20.97MB/40.77MB
+ e35bbb871a0c Download complete 
+ 4ed6408da5ad Downloading [==============================>                    ]  25.17MB/40.77MB
+ 4ed6408da5ad Downloading [==================================>                ]  28.15MB/40.77MB
+ 4ed6408da5ad Downloading [=====================================>             ]  30.41MB/40.77MB
+ 4224649b16ff Downloading [==============>                                    ]  2.097MB/7.006MB
+ 4ed6408da5ad Downloading [======================================>            ]  31.46MB/40.77MB
+ 4224649b16ff Downloading [=====================================>             ]  5.243MB/7.006MB
+ 4ed6408da5ad Downloading [=========================================>         ]  33.55MB/40.77MB
+ 4224649b16ff Download complete 
+ 4224649b16ff Extracting 1 s
+ 4ed6408da5ad Downloading [===========================================>       ]  35.65MB/40.77MB
+ 4224649b16ff Pull complete 
+ f050e15e09c1 Download complete 
+ 4ed6408da5ad Downloading [=============================================>     ]   36.7MB/40.77MB
+ 4ed6408da5ad Downloading [==============================================>    ]  37.75MB/40.77MB
+ 4ed6408da5ad Downloading [===============================================>   ]   38.8MB/40.77MB
+🐰 Keploy: 2026-04-24T10:53:18.172602865+01:00 	[35mDEBUG[0m	Checking agent health	{"url": "http://localhost:34819/agent/health"}
+ 4ed6408da5ad Downloading [================================================>  ]  39.85MB/40.77MB
+ 4ed6408da5ad Downloading [==================================================>]  40.77MB/40.77MB
+ 4ed6408da5ad Download complete 
+ 4ed6408da5ad Extracting 1 s
+ 4ed6408da5ad Extracting 1 s
+ 4ed6408da5ad Extracting 1 s
+ 4ed6408da5ad Extracting 1 s
+ 4ed6408da5ad Extracting 1 s
+ 4ed6408da5ad Extracting 1 s
+ 4ed6408da5ad Extracting 1 s
+🐰 Keploy: 2026-04-24T10:53:19.17206003+01:00 	[35mDEBUG[0m	Checking agent health	{"url": "http://localhost:34819/agent/health"}
+ dc82bb550350 Pull complete 
+ dc82bb550350 Pull complete 
+ e35bbb871a0c Pull complete 
+ 4ed6408da5ad Pull complete 
+ Image docker.io/keploy/enterprise:v3.3.0 Pulled 
+time="2026-04-24T10:53:19+01:00" level=warning msg="No services to build"
+ Network taskflow_default Creating 
+ Network taskflow_default Created 
+ Container taskflow-postgres-1 Creating 
+ Container keploy-v3-dae1 Creating 
+ Container taskflow-postgres-1 Created 
+ Container keploy-v3-dae1 Created 
+ Container api Creating 
+ Container api Created 
+Attaching to api, keploy-v3-dae1, postgres-1
+ Container keploy-v3-dae1 Starting 
+ Container taskflow-postgres-1 Starting 
+ Container taskflow-postgres-1 Started 
+postgres-1  | 
+postgres-1  | PostgreSQL Database directory appears to contain a database; Skipping initialization
+postgres-1  | 
+ Container keploy-v3-dae1 Started 
+ Container keploy-v3-dae1 Waiting 
+ Container taskflow-postgres-1 Waiting 
+postgres-1  | 2026-04-24 09:53:20.110 UTC [1] LOG:  starting PostgreSQL 15.17 (Debian 15.17-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit
+postgres-1  | 2026-04-24 09:53:20.110 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+postgres-1  | 2026-04-24 09:53:20.110 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+postgres-1  | 2026-04-24 09:53:20.112 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+postgres-1  | 2026-04-24 09:53:20.116 UTC [29] LOG:  database system was shut down at 2026-04-24 08:48:43 UTC
+postgres-1  | 2026-04-24 09:53:20.124 UTC [1] LOG:  database system is ready to accept connections
+🐰 Keploy: 2026-04-24T10:53:20.172651345+01:00 	[35mDEBUG[0m	Checking agent health	{"url": "http://localhost:34819/agent/health"}
+keploy-v3-dae1  | 🐰 Keploy: 2026-04-24T09:53:20.180482595Z 	[34mINFO[0m	Starting Keploy	{"version": "3.3.0", "buildSource": "unknown", "apiServerURL": "https://api.keploy.io", "inDocker": true}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	config has been initialised	{"for cmd": "agent", "config": {"path":"","appName":"","appId":0,"command":"","templatize":{"testSets":[]},"port":34819,"e2e":false,"dnsPort":26789,"proxyPort":16789,"incomingProxyPort":0,"debug":true,"disableTele":true,"disableANSI":false,"jsonOutput":false,"inDocker":true,"containerName":"","networkName":"","buildDelay":30,"test":{"selectedTests":{},"globalNoise":{"global":{},"test-sets":{}},"replaceWith":{"global":{"url":null,"port":null},"test-sets":{}},"delay":5,"host":"localhost","port":0,"grpcPort":0,"ssePort":0,"protocol":{"grpc":{"port":0},"http":{"port":0},"sse":{"port":0}},"apiTimeout":5,"skipCoverage":false,"coverageReportPath":"","ignoreOrdering":true,"mongoPassword":"default@123","language":"","removeUnusedMocks":false,"preserveFailedMocks":false,"fallBackOnMiss":false,"jacocoAgentPath":"","basePath":"","mocking":true,"ignoredTests":{},"disableLineCoverage":false,"disableMockUpload":false,"useLocalMock":false,"updateTemplate":false,"mustPass":false,"maxFailAttempts":5,"maxFlakyChecks":1,"protoFile":"","protoDir":"","protoInclude":[],"compareAll":false,"schemaMatch":false,"updateTestMapping":false,"disableAutoHeaderNoise":false,"strictMockWindow":true},"record":{"filters":[],"basePath":"","recordTimer":0,"metadata":"","sync":false,"enableSampling":0,"memoryLimit":0,"globalPassthrough":false,"tlsPrivateKeyPath":""},"report":{"selectedTestSets":null,"showFullBody":false,"reportPath":"","summary":false,"testCaseIDs":null,"format":""},"normalize":{"selectedTests":null,"testReport":"","allowHighRisk":false},"rerecord":{"selectedTests":null,"filters":null,"host":"","port":0,"showDiff":false,"grpcPort":0,"ssePort":0,"apiTimeout":0,"amendTestSet":false,"branch":"","owner":""},"disableMapping":true,"retryPassing":false,"configPath":"/home/ayush/debug-cloud-replay/repro/taskflow","bypassRules":[],"enableTesting":true,"generateGithubActions":false,"keployContainer":"keploy-v3","keployNetwork":"keploy-network","cmdType":"native","contract":{"services":[],"tests":[],"path":"","download":false,"generate":false,"driven":"consumer","mappings":{"servicesMapping":{},"self":"s1"}},"agent":{"ClientNSPID":0,"Container":"","KeployContainer":"","DockerDelay":0,"Synchronous":false,"AgentURI":"","IsDocker":false,"CommandType":"","EnableTesting":false,"ProxyPort":0,"IncomingProxyPort":0,"DnsPort":0,"Mode":"","GlobalPassthrough":false,"AgentPort":0,"AppPorts":null,"AppNetworks":null,"NetworkAliases":null,"BuildDelay":0,"PassThroughPorts":null,"MemoryLimit":0,"ConfigPath":"","ExtraArgs":null,"EnableSampling":0,"EnableIPv6Redirect":false,"CAJavaHome":"","InMemoryCompose":null},"inCi":false,"serverPort":0,"mockDownload":{"registryIds":null}}}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	Starting the agent in 	{"mode": "test"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	Attaching SockOps...
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	keploy initialized and probes added to the kernel.
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[34mINFO[0m	recording start boottime set	{"ns": 336684021606104}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	Registering the client Info with keploy
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	IPv4-mapped IPv6 for 172.23.0.3 is: 00000000:00000000:0000ffff:ac170003
+keploy-v3-dae1  | 
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	IPv4-mapped IPv6 for 172.23.0.3 is: 00000000:00000000:0000ffff:ac170003
+keploy-v3-dae1  | 
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	proxy ips	{"ipv4": "172.23.0.3", "ipv6": [0,0,65535,2887188483]}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "mysql", "ParserType": "mysql"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "mongo_v2", "ParserType": "mongo_v2"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "grpc", "ParserType": "grpc"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "http2", "ParserType": "http2"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "postgres_v3", "ParserType": "postgres_v3"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "generic", "ParserType": "generic"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "hbase", "ParserType": "hbase"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "kafka", "ParserType": "kafka"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "redis", "ParserType": "redis"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "postgres_v2", "ParserType": "postgres_v2"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "http", "ParserType": "http"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "sqs", "ParserType": "sqs"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	initialized the parser integration	{"Type": "pulsar", "ParserType": "pulsar"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	Detected Docker Shared Volume mode. Exporting certs...	{"path": "/tmp/keploy-tls"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[34mINFO[0m	Merged system CA bundle with Keploy MITM CA	{"system_bytes": 216591, "keploy_bytes": 562, "source_path": "/etc/ssl/certs/ca-certificates.crt", "output": "/tmp/keploy-tls/ca.crt", "keploy_only_output": "/tmp/keploy-tls/keploy-ca.crt"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	TLS Certificates successfully exported to shared volume
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	Starting Tcp Dns Server for handling Dns queries over TCP
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	Starting Udp Dns Server for handling Dns queries over UDP
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[34mINFO[0m	starting UDP DNS server at addr :26789
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[34mINFO[0m	starting TCP DNS server at addr :26789
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[35mDEBUG[0m	Proxy server is listening on :[::]:16789
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[34mINFO[0m	Keploy has taken control of the DNS resolution mechanism, your application may misbehave if you have provided wrong domain name in your application code.
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[34mINFO[0m	Proxy started at port:16789
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:20Z	[34mINFO[0m	Starting Agent's HTTP server on :	{"port": 34819}
+🐰 Keploy: 2026-04-24T10:53:21.172151621+01:00 	[35mDEBUG[0m	Checking agent health	{"url": "http://localhost:34819/agent/health"}
+🐰 Keploy: 2026-04-24T10:53:21.173033843+01:00 	[35mDEBUG[0m	Agent health check response	{"status_code": 200, "body": "\"OK\"\n"}
+🐰 Keploy: 2026-04-24T10:53:21.173070443+01:00 	[35mDEBUG[0m	BeforeTestSetCompose hook executed	{"testRunID": "test-run-0"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	dedup is disabled
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	MockOutgoing function called	{"options": {"Rules":[],"MongoPassword":"default@123","TLSPrivateKey":"","Synchronous":false,"SQLDelay":20000000000,"Mocking":true,"DstCfg":null,"Backdate":"2026-04-24T08:10:36.60398527Z","NoiseConfig":{},"DisableAutoHeaderNoise":false,"SkipTLSMITM":false,"ConnKey":""}}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	Successfully written to nsswitch config of linux
+🐰 Keploy: 2026-04-24T10:53:21.193384312+01:00 	[35mDEBUG[0m	per-test mocks count	{"count": 113}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	Successfully stored mocks for client
+🐰 Keploy: 2026-04-24T10:53:21.210214033+01:00 	[35mDEBUG[0m	Mapping-based mock filtering strategy is disabled, using timestamp-based mock filtering strategy
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	UpdateMockParams called	{"afterTime": "🐰 Keploy(agent): 2000-01-01T00:00:00Z", "beforeTime": "🐰 Keploy(agent): 2026-04-24T10:53:21+01:00", "useMappingBased": false, "mockMappingCount": 0, "strictMockWindow": true}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[34mINFO[0m	strict mock-window containment is ACTIVE for this session — per-test mocks whose request timestamp falls outside the outer test window will be dropped rather than promoted across tests. If your replays start reporting missing mocks after an upgrade, this is likely why. To opt out: set KEPLOY_STRICT_MOCK_WINDOW=0 in the environment, OR test.strictMockWindow: false in keploy.yaml.	{"viaPerCallFlag": true, "viaEnvOverride": false, "escape_hatch_env": "KEPLOY_STRICT_MOCK_WINDOW=0", "escape_hatch_config": "test.strictMockWindow: false"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	strict mock window active for test	{"windowStart": "🐰 Keploy(agent): 2000-01-01T00:00:00Z", "windowEnd": "🐰 Keploy(agent): 2026-04-24T10:53:21+01:00"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	Original mocks before filtering	{"originalFiltered": 113, "originalUnfiltered": 188}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	After filtering	{"filteredMocks": 113, "unfilteredMocks": 188, "unfilteredWithIsFilteredTrue": 0, "unfilteredWithIsFilteredFalse": 188}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	routed startup-init mocks into startup tree	{"count": 301, "firstTestWindow": "🐰 Keploy(agent): 0001-01-01T00:00:00Z", "initialStaging": true}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	Time taken to update mock params duration :	{"duration": "549.475µs"}
+🐰 Keploy: 2026-04-24T10:53:21.211096994+01:00 	[35mDEBUG[0m	Successfully sent mock filter parameters to agent	{"useMappingBased": false, "mockMappingCount": 0}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	Agent marked as ready	{"file": "/tmp/agent.ready"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:21Z	[35mDEBUG[0m	Keploy Agent is ready from the ...
+🐰 Keploy: 2026-04-24T10:53:21.211423972+01:00 	[35mDEBUG[0m	Successfully marked agent as ready
+ Container taskflow-postgres-1 Healthy 
+ Container keploy-v3-dae1 Healthy 
+ Container api Starting 
+ Container api Started 
+api             | INFO:     Started server process [29]
+api             | INFO:     Waiting for application startup.
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m		{"Source socket info": "172.23.0.3:42127"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	Got some Dns queries
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m		{"Record Type": 28, "Received Query": "postgres."}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m		{"Source socket info": "172.23.0.3:42127"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	dns msg RCODE sending back:
+keploy-v3-dae1  | 0
+keploy-v3-dae1  | 
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	Got some Dns queries
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	Writing dns info back to the client...
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m		{"Record Type": 1, "Received Query": "postgres."}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	dns msg RCODE sending back:
+keploy-v3-dae1  | 0
+keploy-v3-dae1  | 
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	Writing dns info back to the client...
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	Inside handleConnection of proxyServer	{"source port": 52130, "Time": 1777024406}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	Handling outgoing connection to destination port	{"Destination port": 5432}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	successfully removed entry from redirect proxy map	{"(Key)/SourcePort": 52130}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	the destination is ipv4
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m		{"DestIp4": 2887188482, "DestPort": 5432}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	Checking for the parser	{"ParserType": "sqs"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	determined the protocol is not HTTP	{"Type": "sqs", "isHTTP": false}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	Checking for the parser	{"ParserType": "redis"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	Checking for the parser	{"ParserType": "postgres_v3"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	The external dependency is supported. Hence using the parser	{"ParserType": "postgres_v3"}
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-12": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-13": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-14": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-15": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-16": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-17": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-18": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-19": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-20": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-21": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-22": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-23": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-24": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-25": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-26": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-27": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-28": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-29": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-30": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-31": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-32": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-33": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-34": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-35": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-36": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-37": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-38": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 2026/04/24 09:53:26 DEBUG keploy-pg-v3 BuildIndex: mock "mock-39": empty ParamOIDs for 7 binds — driver did not send ParameterDescription; proceeding with OID-unknown. Subsequent shape matching may be lenient.
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[31mERROR[0m	v3 replay: failed to build session index	{"Type": "postgres_v3", "totalMocks": 188, "pgV3Mocks": 186, "error": "BuildIndex: query mock \"mock-55\" (invocation \"sha256:cf2f9b5d15a69e62c120b1649c7b9916d06f96e4dbf83b4e6fee004915384338:0:2026-04-24T08:10:44.435324955Z:52\", hash sha256:cf2f9b5d15a69e62c120b1649c7b9916d06f96e4dbf83b4e6fee004915384338) has 2 ParamOIDs but 0 BindValues — every v3 query cohort with partial ParamOIDs must have len==binds", "next_step": "verify mocks.yaml actually contains PostgresV3 mocks (at least one `kind: PostgresV3` entry with spec.postgresV3.type in {session,query,...}), re-record the test-set if the file was edited by hand or captured before the v3 parser landed, and confirm the running keploy server version includes the PostgresV3 mock kind and envelope"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[31mERROR[0m	failed to mock the outgoing message	{"Client ConnectionID": "0", "Destination ConnectionID": "1", "Destination Address": "172.23.0.2:5432", "Client IP Address": "172.23.0.3:52130", "error": "BuildIndex: query mock \"mock-55\" (invocation \"sha256:cf2f9b5d15a69e62c120b1649c7b9916d06f96e4dbf83b4e6fee004915384338:0:2026-04-24T08:10:44.435324955Z:52\", hash sha256:cf2f9b5d15a69e62c120b1649c7b9916d06f96e4dbf83b4e6fee004915384338) has 2 ParamOIDs but 0 BindValues — every v3 query cohort with partial ParamOIDs must have len==binds"}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	time taken by proxy to execute the flow	{"Client ConnectionID": 0, "Duration(ms)": 1}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[35mDEBUG[0m	discarding mock error outside active test	{"error": "mock not found: BuildIndex: query mock \"mock-55\" (invocation \"sha256:cf2f9b5d15a69e62c120b1649c7b9916d06f96e4dbf83b4e6fee004915384338:0:2026-04-24T08:10:44.435324955Z:52\", hash sha256:cf2f9b5d15a69e62c120b1649c7b9916d06f96e4dbf83b4e6fee004915384338) has 2 ParamOIDs but 0 BindValues — every v3 query cohort with partial ParamOIDs must have len==binds", "totalDiscarded": 1}
+keploy-v3-dae1  | 🐰 Keploy(agent): 2026-04-24T09:53:26Z	[31mERROR[0m	failed to handle the client connection	{"error": "BuildIndex: query mock \"mock-55\" (invocation \"sha256:cf2f9b5d15a69e62c120b1649c7b9916d06f96e4dbf83b4e6fee004915384338:0:2026-04-24T08:10:44.435324955Z:52\", hash sha256:cf2f9b5d15a69e62c120b1649c7b9916d06f96e4dbf83b4e6fee004915384338) has 2 ParamOIDs but 0 BindValues — every v3 query cohort with partial ParamOIDs must have len==binds"}
+api             | ERROR:    Traceback (most recent call last):
+api             |   File "/usr/local/lib/python3.13/site-packages/starlette/routing.py", line 638, in lifespan
+api             |     async with self.lifespan_context(app) as maybe_state:
+api             |                ~~~~~~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/fastapi/routing.py", line 216, in merged_lifespan
+api             |     async with original_context(app) as maybe_original_state:
+api             |                ~~~~~~~~~~~~~~~~^^^^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/app/app/main.py", line 34, in lifespan
+api             |     async with engine.begin() as conn:
+api             |                ~~~~~~~~~~~~^^
+api             |   File "/usr/local/lib/python3.13/contextlib.py", line 214, in __aenter__
+api             |     return await anext(self.gen)
+api             |            ^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/ext/asyncio/engine.py", line 1063, in begin
+api             |     async with conn:
+api             |                ^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/ext/asyncio/base.py", line 121, in __aenter__
+api             |     return await self.start(is_ctxmanager=True)
+api             |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/ext/asyncio/engine.py", line 273, in start
+api             |     await greenlet_spawn(self.sync_engine.connect)
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 201, in greenlet_spawn
+api             |     result = context.throw(*sys.exc_info())
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 3278, in connect
+api             |     return self._connection_cls(self)
+api             |            ~~~~~~~~~~~~~~~~~~~~^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 146, in __init__
+api             |     self._dbapi_connection = engine.raw_connection()
+api             |                              ~~~~~~~~~~~~~~~~~~~~~^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/base.py", line 3302, in raw_connection
+api             |     return self.pool.connect()
+api             |            ~~~~~~~~~~~~~~~~~^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/pool/base.py", line 449, in connect
+api             |     return _ConnectionFairy._checkout(self)
+api             |            ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/pool/base.py", line 1263, in _checkout
+api             |     fairy = _ConnectionRecord.checkout(pool)
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/pool/base.py", line 712, in checkout
+api             |     rec = pool._do_get()
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/pool/impl.py", line 179, in _do_get
+api             |     with util.safe_reraise():
+api             |          ~~~~~~~~~~~~~~~~~^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+api             |     raise exc_value.with_traceback(exc_tb)
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/pool/impl.py", line 177, in _do_get
+api             |     return self._create_connection()
+api             |            ~~~~~~~~~~~~~~~~~~~~~~~^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/pool/base.py", line 390, in _create_connection
+api             |     return _ConnectionRecord(self)
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/pool/base.py", line 674, in __init__
+api             |     self.__connect()
+api             |     ~~~~~~~~~~~~~~^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/pool/base.py", line 900, in __connect
+api             |     with util.safe_reraise():
+api             |          ~~~~~~~~~~~~~~~~~^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/util/langhelpers.py", line 146, in __exit__
+api             |     raise exc_value.with_traceback(exc_tb)
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/pool/base.py", line 896, in __connect
+api             |     self.dbapi_connection = connection = pool._invoke_creator(self)
+api             |                                          ~~~~~~~~~~~~~~~~~~~~^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/create.py", line 643, in connect
+api             |     return dialect.connect(*cargs, **cparams)
+api             |            ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/engine/default.py", line 621, in connect
+api             |     return self.loaded_dbapi.connect(*cargs, **cparams)
+api             |            ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/dialects/postgresql/asyncpg.py", line 949, in connect
+api             |     await_only(creator_fn(*arg, **kw)),
+api             |     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 132, in await_only
+api             |     return current.parent.switch(awaitable)  # type: ignore[no-any-return,attr-defined] # noqa: E501
+api             |            ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/sqlalchemy/util/_concurrency_py3k.py", line 196, in greenlet_spawn
+api             |     value = await result
+api             |             ^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/asyncpg/connection.py", line 2443, in connect
+api             |     return await connect_utils._connect(
+api             |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api             |     ...<22 lines>...
+api             |     )
+api             |     ^
+api             |   File "/usr/local/lib/python3.13/site-packages/asyncpg/connect_utils.py", line 1249, in _connect
+api             |     raise last_error or exceptions.TargetServerAttributeNotMatched(
+api             |     ...<2 lines>...
+api             |     )
+api             |   File "/usr/local/lib/python3.13/site-packages/asyncpg/connect_utils.py", line 1218, in _connect
+api             |     conn = await _connect_addr(
+api             |            ^^^^^^^^^^^^^^^^^^^^
+api             |     ...<6 lines>...
+api             |     )
+api             |     ^
+api             |   File "/usr/local/lib/python3.13/site-packages/asyncpg/connect_utils.py", line 1054, in _connect_addr
+api             |     return await __connect_addr(params, True, *args)
+api             |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/asyncpg/connect_utils.py", line 1099, in __connect_addr
+api             |     tr, pr = await connector
+api             |              ^^^^^^^^^^^^^^^
+api             |   File "/usr/local/lib/python3.13/site-packages/asyncpg/connect_utils.py", line 977, in _create_ssl_connection
+api             |     do_ssl_upgrade = await pr.on_data
+api             |                      ^^^^^^^^^^^^^^^^
+api             | ConnectionError: unexpected connection_lost() call
+api             | 
+api             | ERROR:    Application startup failed. Exiting.
+[Kapi exited with code 3
+ Compose Stopping Aborting on container exit...
+ Container api Stopping 
+ Container api Stopped 
+ Container taskflow-postgres-1 Stopping 
+ Container keploy-v3-dae1 Stopping 
+postgres-1      | 2026-04-24 09:53:27.167 UTC [1] LOG:  received fast shutdown request
+postgres-1      | 2026-04-24 09:53:27.167 UTC [1] LOG:  aborting any active transactions
+postgres-1      | 2026-04-24 09:53:27.169 UTC [1] LOG:  background worker "logical replication launcher" (PID 32) exited with exit code 1
+postgres-1      | 2026-04-24 09:53:27.169 UTC [27] LOG:  shutting down
+postgres-1      | 2026-04-24 09:53:27.170 UTC [27] LOG:  checkpoint starting: shutdown immediate
+postgres-1      | 2026-04-24 09:53:27.175 UTC [27] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.001 s, total=0.006 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB
+postgres-1      | 2026-04-24 09:53:27.178 UTC [1] LOG:  database system is shut down
+ Container taskflow-postgres-1 Stopped 
+[Kpostgres-1 exited with code 0
+ Container keploy-v3-dae1 Stopped 
+[Kkeploy-v3-dae1 exited with code 137
+
+🐰 Keploy: 2026-04-24T10:53:38.622209288+01:00 	[35mDEBUG[0m	container status	{"status": "exited", "containerName": "api"}
+🐰 Keploy: 2026-04-24T10:53:38.631375917+01:00 	[35mDEBUG[0m	Running docker compose down to clean up containers and networks	{"composeFile": "docker-compose-tmp.yaml"}
+🐰 Keploy: 2026-04-24T10:53:39.027187606+01:00 	[31mERROR[0m	error while running the app	{"error": "exit status 3"}
+🐰 Keploy: 2026-04-24T10:53:39.027312056+01:00 	[31mERROR[0m	application failed to run; check the application logs for details or verify the app command is correct	{"error": "an unexpected error occurred: exit status 3"}
+🐰 Keploy: 2026-04-24T10:53:39.027797082+01:00 	[35mDEBUG[0m	failed to notify agent of graceful shutdown	{"error": "Post \"http://localhost:34819/agent/graceful-shutdown\": dial tcp [::1]:34819: connect: connection refused"}
+🐰 Keploy: 2026-04-24T10:53:39.027818052+01:00 	[35mDEBUG[0m	failed to notify agent of graceful shutdown	{"error": "Post \"http://localhost:34819/agent/graceful-shutdown\": dial tcp [::1]:34819: connect: connection refused"}
+🐰 Keploy: 2026-04-24T10:53:39.027826661+01:00 	[34mINFO[0m	stopping Keploy	{"reason": "failed to run test set: context canceled"}
+🐰 Keploy: 2026-04-24T10:53:39.028037739+01:00 	[35mDEBUG[0m	failed to notify agent of graceful shutdown	{"error": "Post \"http://localhost:34819/agent/graceful-shutdown\": dial tcp [::1]:34819: connect: connection refused"}
+🐰 Keploy: 2026-04-24T10:53:39.028069489+01:00 	[35mDEBUG[0m	failed to notify agent of graceful shutdown	{"error": "Post \"http://localhost:34819/agent/graceful-shutdown\": dial tcp [::1]:34819: connect: connection refused"}
+🐰 Keploy: 2026-04-24T10:53:39.028081489+01:00 	[31mERROR[0m	`keploy test` failed mid-run. Rerun with --debug for the full error chain; common causes are (1) an unreachable user app (check the port + --delay), (2) a stale api-server token (run `keploy login`), (3) api-server connectivity issues (verify the --api-server-url and network). If the failure persists after a fresh login, file a bug with the --debug log	{"error": "failed to run test set: context canceled"}

@@ -82,6 +82,26 @@ curl -s http://127.0.0.1:8080/openapi.json | \
 - Or API keys via `X-API-Key: ...`
 - Or a demo fallback: if neither is supplied, the request resolves to `demo@taskflow.dev` if it exists. This keeps the smoke test simple; for real use disable the fallback in `app/security.py::get_current_user`.
 
+## Keploy record & replay
+
+```bash
+# bring postgres up and seed (keploy will reuse the running postgres via the compose project)
+docker compose up -d postgres
+docker compose --profile seed run --rm seed
+
+# record — generates keploy/test-set-0/{tests,mocks.yaml}
+sudo -E env PATH="$PATH" keploy record -c "docker compose up api"
+# in another shell, drive traffic, then Ctrl+C the recorder
+bash test.sh
+
+# replay
+sudo -E env PATH="$PATH" keploy test -c "docker compose up api"
+```
+
+Notes:
+- Do not pass `--no-deps` — the generated `docker-compose-tmp.yaml` injects a `keploy-agent` service that `api` joins via `network_mode: service:keploy-agent`, and `--no-deps` blocks it from starting.
+- Keploy regenerates `docker-compose-tmp.yaml` on each run; safe to delete between runs.
+
 ## Teardown
 
 ```bash

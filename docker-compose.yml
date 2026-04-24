@@ -16,6 +16,7 @@ services:
       retries: 20
 
   api:
+    container_name: api
     build: .
     environment:
       DATABASE_URL: postgresql+asyncpg://taskflow:taskflow@postgres:5432/taskflow
